@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Models / checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Misc
+.DS_Store
+*.log
+.env
